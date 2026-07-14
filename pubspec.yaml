@@ -1,0 +1,29 @@
+name: uas_absensi
+description: UAS Pemrograman Mobile - Aplikasi Absensi Karyawan
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+  image_picker: ^1.2.2
+  video_player: ^2.9.5
+  geolocator: ^14.0.3
+  google_maps_flutter: ^2.10.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
